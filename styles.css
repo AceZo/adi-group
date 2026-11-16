@@ -95,7 +95,7 @@ body{font-family:Inter,Manrope,Arial,sans-serif}h1,h2,h3,.stats b,.cargo b,.faq 
 @media(max-width:680px){.benefits .stats>div,.benefits .stats>div+div{padding:22px 0;border-left:0}.hero{background-position:70% center}}
 
 /* v9.1 — позиция фото: фура правее и выше */
-.hero::before{content:"";position:absolute;z-index:0;right:0;top:-16%;width:68%;height:118%;background:linear-gradient(90deg,rgba(18,22,25,.45),transparent 55%),url(hero-truck.jpg?v=96) 50% 50%/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+.hero::before{content:"";position:absolute;z-index:0;right:0;top:-16%;width:68%;height:118%;background:linear-gradient(90deg,rgba(18,22,25,.45),transparent 55%),url(hero-truck.jpg?v=97) 50% 50%/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
 @media(max-width:900px){.hero::before{width:80%}}
 @media(max-width:680px){.hero::before{width:100%;height:46%;top:auto;bottom:48px;background-position:60% 50%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 35%);mask-image:linear-gradient(180deg,transparent 0,#000 35%)}}
 /* услуги: авто / ЖД / склад */
